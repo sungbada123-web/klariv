@@ -1,95 +1,47 @@
-# AURAON - Deutsche Schlaf-Neurotechnologie
+# Klariv Vision - Advanced Myopia Research Institute
 
-Eine professionelle, medizinische Website für AURAON Technology, entwickelt nach strengen deutschen Industriestandards ("Loewenstein Aesthetic").
+Klariv Vision is a professional medical technology platform dedicated to pioneering evidence-based myopia control solutions. Based in Silicon Valley, our institute focuses on the synergy of optical engineering and pharmacology to reverse the global myopia epidemic.
 
-## 🎯 Projekt-Übersicht
+## 🌟 Vision & Mission
 
-Diese Website repräsentiert die digitale Präsenz von AURAON, einem führenden Innovator in der Schlafneurotechnologie. Das Design folgt einer präzisen, cleanen und medizinischen Ästhetik.
+Our mission is to provide the next generation with advanced vision restoration technologies developed through rigorous academic research and clinical validation.
 
-### Kern-Architektur (4-Layer Structure)
-Die Homepage wurde in eine strikte 4-Ebenen-Struktur refaktoriert, um maximale Übersichtlichkeit zu gewährleisten:
+- **US-Based Innovation**: Led by a multidisciplinary team with Ivy League heritage (Stanford/MIT).
+- **Evidence-Based Care**: Leveraging patented defocus optics and precision pharmacology.
+- **Global Reach**: Bringing cutting-edge vision care to markets worldwide, with a strategic focus on expanding advanced technologies to China.
 
-1.  **Brand Hero**: Großflächige emotionale Ansprache mit minimalistischem Branding.
-2.  **Competence Matrix**: Die zentrale Geschäftspräsentation (siehe unten).
-3.  **Philosophy & Innovation**: "Made in Germany" Qualitätsversprechen und Forschung.
-4.  **Global Footer**: Rechtliche Navigation und Kontakt.
+## 🛠️ Technology Stack
 
-### Das 4-Säulen Produkt-Matrix
-Das Herzstück der Website ist die interaktive Matrix, die das Portfolio in vier Dimensionen gliedert:
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
 
-1.  **Klinische Therapie (Clinical Therapy)**
-    *   *Auraon Pulse*: Medizinprodukt zur Neurotransmitter-Regulation (CES).
-    *   *Auraon Mind*: Digitale Therapeutika (CBT-I) mit KI-Rezepten.
-2.  **Sensorische Interaktion (Sensory Interaction)**
-    *   *Auraon Pet*: Biofeedback-Roboter mit H2C-Atmungssynchronisation.
-    *   *Auraon Comfort*: Bionische Kissen und sensorische Augenmasken.
-3.  **Digitale Diagnostik (Digital Diagnostics)**
-    *   *Auraon Hub*: Dezentrales KI-Datencenter (Privacy First).
-    *   *Auraon Eye*: Berührungslose 60GHz-Radarüberwachung.
-4.  **Umgebung & Lifestyle (Ambient & Lifestyle)**
-    *   *Auraon Space*: Zirkadiane Licht- und Luftsteuerung.
-    *   *Auraon Essence*: Biologische Nährstoffregulierung (Tee/Supplements).
+## 🚀 Getting Started
 
-## 🎨 Design-System ("Loewenstein Style")
+### Development
 
-Das visuelle Design wurde radikal auf industrielle Präzision getrimmt:
+First, install the dependencies:
 
-*   **Zero Border Radius**: Alle UI-Elemente (Buttons, Cards, Inputs) sind streng rechtwinklig. Keine Rundungen.
-*   **Precision Grid**: Layouts basieren auf pixelgenauen Rastern (`gap-px`), getrennt durch feine Linien statt Schatten.
-*   **Industrial Typography**: 
-    *   Navigation und Tags in `UPPERCASE` mit erhöhtem `tracking` (Laufweite).
-    *   Schriftart: **Inter** (Google Fonts) in `Light` (300) und `Bold` (700) Kontrasten.
-*   **Absolute Centering**: Alle Layouts sind strikt zentriert (`max-w-[1600px] mx-auto`), um visuelle Balance zu garantieren.
-*   **Farben**:
-    *   `#003366` (Medical Blue) - Primär
-    *   `#0066CC` (Vital Cyan) - Akzent
-    *   `#E2E8F0` (Clinical Grey) - Rasterlinien
-
-## 🛠️ Technologie-Stack
-
-*   **Core**: Next.js (App Router)
-*   **Styling**: Tailwind CSS (mit Custom Config für Layouts)
-*   **Animation**: Framer Motion (für Tab-Switching und Hover-Effekte)
-*   **Icons**: Lucide React
-*   **Data**: TypeScript-basiertes i18n Datensystem (`app/data/products.ts`)
-
-## 📂 Projekt-Struktur
-
-```
-auraon.de/
-├── app/
-│   ├── components/         
-│   │   ├── ProductMatrix.tsx   # Kern-Komponente der 4-Säulen-Matrix
-│   │   ├── Navigation.tsx      # Grid-basiertes zentriertes Menü
-│   │   ├── Footer.tsx
-│   │   └── ProductCard.tsx
-│   ├── data/
-│   │   └── products.ts         # SSOT für Produktdaten (DE/EN/CN)
-│   ├── products/               # Detailseiten (Loewenstein-Layout)
-│   ├── science/                # Wissenschaftsseite
-│   ├── legal/                  # Impressum & Datenschutz
-│   └── globals.css             # Globale Tailwind-Regeln
-└── public/                     # Assets
-```
-
-## 🚀 Entwicklung & Deployment
-
-### Setup
 ```bash
 npm install
+```
+
+Then, run the development server:
+
+```bash
 npm run dev
 ```
 
-### Build
+### Production Build
+
+To create an optimized production build:
+
 ```bash
 npm run build
-npm start
 ```
 
-### i18n Konfiguration
-Die Mehrsprachigkeit ist datenseitig vorbereitet. Alle Produkttexte liegen in `app/data/products.ts` bereits in DE, EN und CN vor. Die UI-Komponenten konsumieren dieses Datenmodell dynamisch.
+## ⚖️ License & Copyright
 
----
-
-**© 2026 AURAON Technology GmbH**  
-*Innovation for Better Sleep. Made in Globaly.*
+© 2026 Klariv Vision. All rights reserved.
+Pioneering the future of vision restoration.
