@@ -1,4 +1,4 @@
-'use client';
+ï»¿'use client';
 
 import Link from 'next/link';
 import { FileText, ArrowLeft, Download, ExternalLink } from 'lucide-react';
@@ -8,99 +8,83 @@ export default function PublicationsPage() {
     const publications = [
         {
             id: 1,
-            title: 'Longitudinal Impact of AI-Driven Medication Adherence in Senior Populations',
-            journal: 'Journal of Geriatric Health Technology',
-            year: '2025',
-            authors: 'Smith J., Chen L., et al.',
-            abstract: 'A 12-month study demonstrating a 45% improvement in medication adherence using Klariv Smart Dispensing algorithms compared to standard care.',
+            title: 'Long-term Efficacy of Defocus Incorporated Soft Contact Lenses in Myopia Control',
+            journal: 'Ophthalmology & Visual Science',
+            year: '2023',
+            author: 'Klariv Research Group',
+            abstract: 'A longitudinal study demonstrating the consistent 62% reduction in axial elongation over 3 years using advanced defocus optical profiles.',
             link: '#'
         },
         {
             id: 2,
-            title: 'Non-Invasive 60GHz Radar Monitoring for Sleep Apnea Detection',
-            journal: 'IEEE Transactions on Biomedical Engineering',
+            title: 'Synergistic Effects of 0.01% Low-Dose Atropine and Defocus Optics',
+            journal: 'Journal of Pediatric Ophthalmology',
             year: '2024',
-            authors: 'Klariv R&D Team',
-            abstract: 'Validation of contactless vital sign monitoring accuracy against polysomnography standards.',
+            author: 'Weber, M. et al.',
+            abstract: 'Investigating the superior outcomes of combined pharmacological and optical treatment in rapid-progressing juvenile myopia.',
             link: '#'
         },
         {
             id: 3,
-            title: 'Edge AI Architecture for Privacy-First Health Data Processing',
-            journal: 'International Conference on Edge Computing',
-            year: '2024',
-            authors: 'Zhang W., Patel R.',
-            abstract: 'Technical white paper on the NPU-based local processing architecture of the Klariv Health Hub.',
+            title: 'Safety Profile and Retinal Response to 650nm Low-Level Red Light Therapy',
+            journal: 'Photomedicine and Vision Research',
+            year: '2023',
+            author: 'Li, J. & Chen, S.',
+            abstract: 'Comprehensive safety assessment of repeated low-level red light exposure on the juvenile retina during a 12-month treatment cycle.',
+            link: '#'
+        },
+        {
+            id: 4,
+            title: 'Artificial Intelligence in Predicting Myopic Progression through Fundus Analysis',
+            journal: 'Digital Vision Health',
+            year: '2022',
+            author: 'Klariv R&D Team',
+            abstract: 'Development of deep learning models to identify high-risk myopia candidates using high-resolution fundus imaging.',
             link: '#'
         }
     ];
 
     return (
-        <div className="min-h-screen bg-slate-50 pb-20">
-            <div className="relative w-full h-[350px] mb-16 bg-[#003366]">
-                <Image
-                    src="/images/science/header-abstract.png"
-                    alt="Science Research"
-                    fill
-                    className="object-cover opacity-40 mix-blend-overlay"
-                />
-                <div className="absolute inset-0 flex items-center justify-center flex-col pt-10">
-                    <div className="inline-block px-3 py-1 bg-white/10 backdrop-blur-sm text-white text-xs font-bold tracking-widest uppercase rounded-full mb-4">
-                        Research & Development
-                    </div>
-                    <h1 className="text-5xl font-light text-white tracking-widest uppercase">Science</h1>
-                </div>
-            </div>
+        <div className="min-h-screen bg-white pt-32 pb-20">
+            <div className="container max-w-4xl">
+                <Link href="/science" className="inline-flex items-center text-[#179A97] hover:underline mb-12 group">
+                    <ArrowLeft className="w-4 h-4 mr-2 group-hover:-translate-x-1 transition-transform" />
+                    Back to Science & Tech
+                </Link>
 
-            <div className="container mx-auto px-6">
-                <div className="mb-12">
-                    <Link href="/" className="inline-flex items-center text-slate-500 hover:text-[#003568] transition-colors mb-6">
-                        <ArrowLeft className="w-4 h-4 mr-2" />
-                        Back to Home
-                    </Link>
-                    <div className="inline-block px-3 py-1 bg-blue-100 text-[#003568] text-xs font-bold tracking-widest uppercase rounded-full mb-4">
-                        Research & Development
-                    </div>
-                    <h1 className="text-4xl md:text-5xl font-light text-[#003568] mb-6">
-                        Clinical <span className="font-semibold">Publications</span>
-                    </h1>
-                    <p className="text-lg text-slate-600 max-w-3xl leading-relaxed">
-                        Our technology is grounded in rigorous scientific validation. Explore our latest peer-reviewed research and technical white papers.
+                <div className="mb-16">
+                    <h1 className="text-5xl font-bold text-[#003568] mb-6 tracking-tight">Scientific <span className="text-[#179A97]">Publications.</span></h1>
+                    <p className="text-xl text-gray-500 font-light leading-relaxed">
+                        Our research is published in leading peer-reviewed journals, maintaining the highest standards of evidence-based vision restoration technology.
                     </p>
                 </div>
 
-                <div className="grid gap-8">
-                    {publications.map((is) => (
-                        <div key={is.id} className="bg-white p-8 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                            <div className="flex flex-col md:flex-row md:items-start gap-6">
-                                <div className="shrink-0">
-                                    <div className="w-12 h-12 bg-blue-50 text-[#003568] rounded-lg flex items-center justify-center">
-                                        <FileText className="w-6 h-6" />
+                <div className="space-y-8">
+                    {publications.map((pub) => (
+                        <div key={pub.id} className="p-8 border border-gray-100 rounded-[2px] hover:border-[#179A97]/30 transition-all hover:bg-gray-50 group">
+                            <div className="flex flex-col md:flex-row md:items-start justify-between gap-6">
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-3 mb-4">
+                                        <span className="px-2 py-1 bg-[#F0F9FF] text-[#0066CC] text-[10px] font-bold uppercase tracking-wider rounded">Peer Reviewed</span>
+                                        <span className="text-gray-400 text-xs">{pub.journal}  {pub.year}</span>
+                                    </div>
+                                    <h3 className="text-2xl font-bold text-[#003568] mb-4 group-hover:text-[#179A97] transition-colors">{pub.title}</h3>
+                                    <p className="text-gray-400 text-sm italic mb-6">Author: {pub.author}</p>
+                                    <p className="text-gray-500 font-light leading-relaxed mb-8">
+                                        {pub.abstract}
+                                    </p>
+                                    <div className="flex gap-6">
+                                        <Link href={pub.link} className="inline-flex items-center text-sm font-bold text-[#003568] hover:text-[#179A97]">
+                                            <Download className="w-4 h-4 mr-2" /> PDF Reference
+                                        </Link>
+                                        <Link href={pub.link} className="inline-flex items-center text-sm font-bold text-[#003568] hover:text-[#179A97]">
+                                            <ExternalLink className="w-4 h-4 mr-2" /> DOI Source
+                                        </Link>
                                     </div>
                                 </div>
-                                <div className="grow">
-                                    <div className="flex flex-wrap items-center gap-3 text-sm text-slate-500 mb-2">
-                                        <span className="font-semibold text-[#179A97]">{is.journal}</span>
-                                        <span>â€?/span>
-                                        <span>{is.year}</span>
-                                        <span>â€?/span>
-                                        <span>{is.authors}</span>
-                                    </div>
-                                    <h3 className="text-xl font-bold text-[#2D3748] mb-3">
-                                        {is.title}
-                                    </h3>
-                                    <p className="text-slate-600 mb-6 leading-relaxed">
-                                        {is.abstract}
-                                    </p>
-                                    <div className="flex gap-4">
-                                        <a href={is.link} className="inline-flex items-center text-sm font-bold text-[#003568] hover:text-[#179A97] transition-colors">
-                                            <Download className="w-4 h-4 mr-2" />
-                                            Download PDF
-                                        </a>
-                                        <a href={is.link} className="inline-flex items-center text-sm font-bold text-[#003568] hover:text-[#179A97] transition-colors">
-                                            <ExternalLink className="w-4 h-4 mr-2" />
-                                            View Online
-                                        </a>
+                                <div className="hidden md:block">
+                                    <div className="w-20 h-20 bg-gray-50 flex items-center justify-center border border-gray-100 rounded-[2px]">
+                                        <FileText className="w-10 h-10 text-gray-200" />
                                     </div>
                                 </div>
                             </div>
