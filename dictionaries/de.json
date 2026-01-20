@@ -1,0 +1,139 @@
+{
+    "navigation": {
+        "products": "Produkte",
+        "solutions": "Lösungen",
+        "science": "Wissenschaft",
+        "about": "Über Uns",
+        "contact": "Kontakt",
+        "consultation": "Expertenrat"
+    },
+    "hero": {
+        "title_Line1": "Professionelles",
+        "title_Line2": "Zentrum für Sehkorrektur.",
+        "description": "Nicht nur Geräte, sondern ein umfassender Dienst zur Wiederherstellung der Sehkraft. Unter der Leitung professioneller Rehabilitationstherapeuten formen wir durch personalisierte 20-50-minütige Trainingseinheiten die klare Sicht für Kinder neu.",
+        "cta_primary": "Mitgliedschaftstraining Starten",
+        "cta_secondary": "Wissenschaftliche Bestätigung Ansehen",
+        "badge_hub": "Elite Vision Hub",
+        "badge_research": "Stanford & Cambridge R&D Support"
+    },
+    "hero_carousel": [
+        {
+            "tag": "US R&D • Hainan Priority",
+            "title": "Präzise Myopie-Kontrolle",
+            "subtitle": "Verlangsamt das Fortschreiten um bis zu 62%.",
+            "description": "Fortschrittliche bifokale ActivControl-Technologie für klinische Wirksamkeit und Komfort.",
+            "cta": "Mehr Entdecken"
+        },
+        {
+            "tag": "Klinische Pharmakologie",
+            "title": "Atropin mit verzögerter Freisetzung",
+            "subtitle": "0.01% Gezielte Hemmung.",
+            "description": "Präzisionsgelformulierung zur Verlangsamung der Myopie mit minimalen Nebenwirkungen durch Zugang zum Hainan FTP.",
+            "cta": "Mehr Entdecken"
+        },
+        {
+            "tag": "KI-Visuelle Wissenschaft",
+            "title": "Intelligentes KI-Training",
+            "subtitle": "650nm Rotlichttherapie.",
+            "description": "Kombinierte Lasertherapie und Ziliarmuskelkonditionierung für ein integriertes Sehkraftmanagement.",
+            "cta": "Mehr Entdecken"
+        }
+    ],
+    "quick_access": {
+        "optical": {
+            "title": "Optische Korrektur",
+            "desc": "FDA-zugelassene Defokus-Weichlinsen."
+        },
+        "pharma": {
+            "title": "Pharmakologie",
+            "desc": "Klinisches Gel mit niedriger Konzentration."
+        },
+        "ai_therapy": {
+            "title": "KI-Therapie",
+            "desc": "Rotlicht-Ziliartraining."
+        },
+        "lab": {
+            "title": "F&E Labor",
+            "desc": "Boston Engineering Hub."
+        },
+        "cta": "Wissenschaftliche Details"
+    },
+    "featured": {
+        "badge": "Flaggschiff-Technologie",
+        "title_line1": "Klariv",
+        "title_line2": "ActivControl™",
+        "description": "Das weltweit führende bifokale weiche Kontaktlinsensystem. Entwickelt mit proprietären optischen Defokuszonen, um das Wachstum des Augapfels effektiv zu hemmen.",
+        "features": [
+            "Patentierte bifokale aktive Kontrolle",
+            "Klinisch validierte 3-Jahres-Längsschnittstudie",
+            "Medizinisches Silikon mit hoher Sauerstoffdurchlässigkeit",
+            "NMPA & FDA dual zertifizierte Sicherheit"
+        ],
+        "cta": "Klinische Daten Ansehen",
+        "stat_value": "62%",
+        "stat_label": "Reduzierung des Myopie-Fortschritts"
+    },
+    "matrix": {
+        "title": "Integrierte Lösungsmatrix",
+        "description": "Ein zusammengesetzter Ansatz für die Sehegesundheit von Jugendlichen, der optische Technik, pharmakologische Hemmung und KI-gesteuertes Training kombiniert.",
+        "cta": "Vollständiges Portfolio"
+    },
+    "products": {
+        "redlight": {
+            "name": "Klariv KI-Training",
+            "tagline": "Präzises 650nm Rotlichtsystem",
+            "category": "Instrument",
+            "description": "Global führendes integriertes 650nm Low-Level-Rotlichttherapie- und intelligentes Ziliarmuskeltrainingssystem.",
+            "priority_badge": "Bevorzugter Zugang"
+        },
+        "acupoint": {
+            "name": "Smart Acupoint Optical",
+            "tagline": "Intelligente Sehnervstimulation",
+            "category": "Instrument",
+            "description": "Nutzung von Mikrostromstimulation an wichtigen Augenakupunkturpunkten zur Linderung der Ziliarmüdigkeit.",
+            "priority_badge": "Bevorzugter Zugang"
+        },
+        "massage": {
+            "name": "3D Multi-Freq Massage",
+            "tagline": "Hochfrequenz-Bio-Entlastung",
+            "category": "Instrument",
+            "description": "Fortschrittliches 3D-Multi-Frequenz-Vibrationssystem zur Optimierung des Blutflusses.",
+            "priority_badge": "Bevorzugter Zugang"
+        },
+        "activcontrol": {
+            "name": "ActivControl Linsen",
+            "tagline": "Myopie-Management Defokus-Optik",
+            "category": "Optisch",
+            "description": "Präzisions-Defokus-Weichlinsen als ergänzende Lösung."
+        },
+        "atropine": {
+            "name": "Klariv Augengel",
+            "tagline": "Pharmakologische Wachstumshemmung",
+            "category": "Pharmakologie",
+            "description": "Niedrig konzentriertes 0.01% Atropingel als klinische chemische Unterstützung."
+        }
+    },
+    "commitment": {
+        "badge": "Globale Infrastruktur",
+        "title_line1": "US-Ingenieurwesen.",
+        "title_line2": "Globaler Einfluss.",
+        "description": "Mit Hauptsitz in Boston und einem tiefen Fertigungszentrum im Freihandelshafen Hainan verbindet Klariv westliche F&E mit den dynamischsten Gesundheitsdaten-Ökosystemen der Welt.",
+        "stats": [
+            {
+                "label": "F&E BASIS",
+                "value": "Boston, MA",
+                "sub": "Zentrum der Optischen Wissenschaft"
+            },
+            {
+                "label": "KLINISCHES ZENTRUM",
+                "value": "Hainan FTP",
+                "sub": "Beschleunigter Zugang"
+            },
+            {
+                "label": "WIRKSAMKEIT",
+                "value": "62%",
+                "sub": "Klinisch Validiert"
+            }
+        ]
+    }
+}

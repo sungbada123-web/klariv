@@ -1,0 +1,139 @@
+{
+    "navigation": {
+        "products": "Products",
+        "solutions": "Solutions",
+        "science": "Science",
+        "about": "About",
+        "contact": "Contact",
+        "consultation": "Consult Specialist"
+    },
+    "hero": {
+        "title_Line1": "Professional Juvenile",
+        "title_Line2": "Vision Correction Center.",
+        "description": "Not just equipment, but a comprehensive vision restoration service. Under the guidance of professional rehabilitation therapists, we reshape clear vision for children through personalized 20-50 minute training sessions.",
+        "cta_primary": "Start Membership Training",
+        "cta_secondary": "View Scientific Endorsement",
+        "badge_hub": "Elite Vision Hub",
+        "badge_research": "Stanford & Cambridge R&D Support"
+    },
+    "hero_carousel": [
+        {
+            "tag": "US R&D • Hainan Priority",
+            "title": "Precision Myopia Control",
+            "subtitle": "Slows progression by up to 62%.",
+            "description": "Advanced dual-focus ActivControl technology engineered for clinical efficacy and comfort.",
+            "cta": "Discover More"
+        },
+        {
+            "tag": "Clinical Pharmacology",
+            "title": "Sustained-Release Atropine",
+            "subtitle": "0.01% Targeted Inhibition.",
+            "description": "Precision gel formulation designed to slow myopia with minimal side effects through Hainan FTP access.",
+            "cta": "Discover More"
+        },
+        {
+            "tag": "AI Visual Science",
+            "title": "Intelligent AI Training",
+            "subtitle": "650nm Red Light Therapy.",
+            "description": "Combined laser therapy and ciliary muscle conditioning for integrated vision health management.",
+            "cta": "Discover More"
+        }
+    ],
+    "quick_access": {
+        "optical": {
+            "title": "Optical Correction",
+            "desc": "FDA-cleared defocus soft lenses."
+        },
+        "pharma": {
+            "title": "Pharmacology",
+            "desc": "Low-concentration clinical gel."
+        },
+        "ai_therapy": {
+            "title": "AI Therapy",
+            "desc": "Red light ciliary training."
+        },
+        "lab": {
+            "title": "R&D Lab",
+            "desc": "Boston Engineering Hub."
+        },
+        "cta": "Scientific Details"
+    },
+    "featured": {
+        "badge": "Flagship Technology",
+        "title_line1": "Klariv",
+        "title_line2": "ActivControl™",
+        "description": "The world's leading dual-focus soft contact lens system. Engineered with proprietary optical defocus zones to effectively inhibit eyeball elongation.",
+        "features": [
+            "Patented Dual-Focus Active Control",
+            "Clinically Validated 3-Year Longitudinal Study",
+            "High Oxygen Permeability Medical-Grade Silicon",
+            "NMPA & FDA Dual-Certified Safety"
+        ],
+        "cta": "View Clinical Data",
+        "stat_value": "62%",
+        "stat_label": "Reduction in Myopia Progression"
+    },
+    "matrix": {
+        "title": "Integrated Solution Matrix",
+        "description": "A composite approach to juvenile vision health, combining optical engineering, pharmacological inhibition, and AI-driven training.",
+        "cta": "Full Portfolio"
+    },
+    "products": {
+        "redlight": {
+            "name": "Klariv AI Training",
+            "tagline": "Precision 650nm Red Light System",
+            "category": "Instrument",
+            "description": "Global leading integrated 650nm low-level red light therapy and intelligent ciliary muscle training system.",
+            "priority_badge": "Priority Access"
+        },
+        "acupoint": {
+            "name": "Smart Acupoint Optical",
+            "tagline": "Intelligent Vision Nerve Stimulation",
+            "category": "Instrument",
+            "description": "Utilizing micro-current stimulation on key ocular acupoints to relieve ciliary fatigue.",
+            "priority_badge": "Priority Access"
+        },
+        "massage": {
+            "name": "3D Multi-Freq Massage",
+            "tagline": "High-Frequency Ocular Bio-Relief",
+            "category": "Instrument",
+            "description": "Advanced 3D multi-frequency vibration system that optimizes blood flow.",
+            "priority_badge": "Priority Access"
+        },
+        "activcontrol": {
+            "name": "ActivControl Lenses",
+            "tagline": "Myopia Management Defocus Optics",
+            "category": "Optical",
+            "description": "Precision defocus soft contact lenses used as a supplementary solution."
+        },
+        "atropine": {
+            "name": "Klariv Ophthalmic Gel",
+            "tagline": "Pharmacological Growth Inhibition",
+            "category": "Pharmacology",
+            "description": "Low-concentration 0.01% atropine gel serving as a clinical chemical support."
+        }
+    },
+    "commitment": {
+        "badge": "Global Infrastructure",
+        "title_line1": "US Engineering.",
+        "title_line2": "Global Impact.",
+        "description": "Headquartered in Boston with a deep manufacturing hub in the Hainan Free Trade Port, Klariv bridges Western R&D with the world's most dynamic healthcare data ecosystems.",
+        "stats": [
+            {
+                "label": "R&D BASE",
+                "value": "Boston, MA",
+                "sub": "Hub of Optical Science"
+            },
+            {
+                "label": "CLINICAL HUB",
+                "value": "Hainan FTP",
+                "sub": "Accelerated Access"
+            },
+            {
+                "label": "EFFICACY",
+                "value": "62%",
+                "sub": "Clinically Validated"
+            }
+        ]
+    }
+}

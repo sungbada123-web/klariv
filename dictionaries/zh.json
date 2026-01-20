@@ -1,0 +1,139 @@
+{
+    "navigation": {
+        "products": "产品中心",
+        "solutions": "方案体系",
+        "science": "权威科研",
+        "about": "关于科睿视",
+        "contact": "联系我们",
+        "consultation": "专家咨询"
+    },
+    "hero": {
+        "title_Line1": "专业的青少年",
+        "title_Line2": "视力矫正中心.",
+        "description": "不只是仪器，更是全方位的视力修复服务。在专业康复师指导下，通过 20-50 分钟专业定制化训练，利用源自斯坦福与剑桥大学的科研成果，为孩子重塑清晰视野。",
+        "cta_primary": "开启会员定制训练",
+        "cta_secondary": "查看权威技术背书",
+        "badge_hub": "Elite Vision Hub",
+        "badge_research": "Stanford & Cambridge R&D Support"
+    },
+    "hero_carousel": [
+        {
+            "tag": "美国研发 • 海南先行",
+            "title": "精密近视防控",
+            "subtitle": "减缓近视进展达 62%。",
+            "description": "采用先进的双焦点 ActivControl 技术，专为临床疗效与配戴舒适度设计。",
+            "cta": "了解更多"
+        },
+        {
+            "tag": "临床药理学",
+            "title": "缓释阿托品凝胶",
+            "subtitle": "0.01% 精准抑制。",
+            "description": "低浓度精准凝胶配方，通过海南自贸港特许通道，以极低副作用有效延缓近视。",
+            "cta": "了解更多"
+        },
+        {
+            "tag": "AI 视觉科学",
+            "title": "智能 AI 训练仪",
+            "subtitle": "650nm 红光疗法。",
+            "description": "结合激光疗法与睫状肌调节训练，一体化视力健康管理。",
+            "cta": "了解更多"
+        }
+    ],
+    "quick_access": {
+        "optical": {
+            "title": "光学矫正",
+            "desc": "FDA 认证的双焦点防控离焦镜。"
+        },
+        "pharma": {
+            "title": "药物治疗",
+            "desc": "0.01% 临床低浓度阿托品。"
+        },
+        "ai_therapy": {
+            "title": "AI 物理训练",
+            "desc": "红光疗法与睫状肌功能增益。"
+        },
+        "lab": {
+            "title": "研发实验室",
+            "desc": "波士顿精密工程研究中心。"
+        },
+        "cta": "临床科学详情"
+    },
+    "featured": {
+        "badge": "旗舰技术",
+        "title_line1": "Klariv",
+        "title_line2": "ActivControl™",
+        "description": "全球领先的双焦点软性亲水接触镜系统。采用独有光学离焦区设计，有效抑制眼轴增长，同时提供清晰的临床级视觉质量。",
+        "features": [
+            "专利双焦主动防控技术",
+            "临床验证 3 年纵向研究",
+            "高透氧医疗级硅水凝胶",
+            "NMPA & FDA 双重安全认证"
+        ],
+        "cta": "查看临床数据",
+        "stat_value": "62%",
+        "stat_label": "减缓近视进展"
+    },
+    "matrix": {
+        "title": "综合视力健康矩阵",
+        "description": "通过光学工程、药理抑制与 AI 物理训练的复合方案，为青少年提供前瞻性、全周期的视力健康管理服务。",
+        "cta": "查看全线产品"
+    },
+    "products": {
+        "redlight": {
+            "name": "Klariv AI 训练仪",
+            "tagline": "精密 650nm 红光系统",
+            "category": "物理矫正",
+            "description": "全球领先的集成 650nm 低能量红光治疗与智能睫状肌训练系统。",
+            "priority_badge": "优先入组"
+        },
+        "acupoint": {
+            "name": "智能穴位理疗视光仪",
+            "tagline": "智能视觉神经刺激",
+            "category": "物理矫正",
+            "description": "利用微电流刺激关键眼部穴位，缓解睫状肌疲劳。",
+            "priority_badge": "优先入组"
+        },
+        "massage": {
+            "name": "3D 多频按摩仪",
+            "tagline": "高频眼部生物舒缓",
+            "category": "物理矫正",
+            "description": "先进的 3D 多频振动系统，优化眼部血流循环。",
+            "priority_badge": "优先入组"
+        },
+        "activcontrol": {
+            "name": "ActivControl 镜片",
+            "tagline": "近视管理离焦光学",
+            "category": "光学方案",
+            "description": "作为物理训练后的辅助方案，使用精密的离焦软性隐形眼镜。"
+        },
+        "atropine": {
+            "name": "科睿视眼科凝胶",
+            "tagline": "药理生长抑制",
+            "category": "药理制剂",
+            "description": "低浓度 0.01% 阿托品凝胶，为严重眼轴增长案例提供临床化学支持。"
+        }
+    },
+    "commitment": {
+        "badge": "Global Infrastructure",
+        "title_line1": "美国科研背书.",
+        "title_line2": "赋能全球愿景.",
+        "description": "科睿视总部位于波士顿，在海南自贸港设有深度的临床转化与制造中心，旨在将顶尖的光学研发能力与全球最具活力的数字医疗生态相结合。",
+        "stats": [
+            {
+                "label": "研发总部",
+                "value": "波士顿",
+                "sub": "光学科学核心区"
+            },
+            {
+                "label": "临床中心",
+                "value": "海南自贸港",
+                "sub": "加速审评审批"
+            },
+            {
+                "label": "防控率",
+                "value": "62%",
+                "sub": "多中心数据验证"
+            }
+        ]
+    }
+}
